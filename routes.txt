@@ -1,9 +1,21 @@
-Block doubleclick.net googlesyndication.com googleadservices.com adservice.google.com app-measurement.com adsrvr.org adjust.com hotjar.com clarity.ms scorecardresearch.com
-OpenAI chatgpt.com openai.com oaistatic.com oaiusercontent.com chat.com
-Claude claude.ai claude.com anthropic.com claudeusercontent.com
-Gemini gemini.google.com aistudio.google.com generativelanguage.googleapis.com gemini.googleusercontent.com
-FinanceCN eastmoney.com 10jqka.com.cn xueqiu.com cninfo.com.cn sse.com.cn szse.cn cs.com.cn
-FinanceGlobal finance.yahoo.com bloomberg.com reuters.com tradingview.com wsj.com ft.com investing.com sec.gov nasdaq.com marketwatch.com cnbc.com
+Grok grok.com x.ai
+Perplexity perplexity.ai pplx.ai perplexity.com
+Cursor cursor.com cursor.sh cursorapi.com
+Copilot githubcopilot.com copilot.microsoft.com copilot.cloud.microsoft copilot.github.com
+OneDrive onedrive.live.com onedrive.com 1drv.com 1drv.ms sharepoint.com
+AppleGlobal testflight.apple.com developer.apple.com apps.apple.com podcasts.apple.com
+CloudDev npmjs.org npmjs.com pypi.org pythonhosted.org docker.com docker.io registry.k8s.io huggingface.co hf.co gitlab.com stackoverflow.com vercel.com
+Steam steampowered.com steamcommunity.com steamstatic.com steamcontent.com steamserver.net
+Discord discord.com discord.gg discordapp.com discordapp.net
+Reddit reddit.com redd.it redditmedia.com redditstatic.com
+Disney disneyplus.com dssott.com bamgrid.com disney-plus.net
+News bbc.com bbc.co.uk apnews.com nytimes.com economist.com washingtonpost.com theguardian.com
+Block doubleclick.net googlesyndication.com googleadservices.com adservice.google.com app-measurement.com adsrvr.org adjust.com hotjar.com clarity.ms scorecardresearch.com ads-twitter.com ads.linkedin.com ads.youtube.com analytics.google.com google-analytics.com
+OpenAI chatgpt.com openai.com oaistatic.com oaiusercontent.com chat.com openaiassets.com sora.com
+Claude claude.ai claude.com anthropic.com claudeusercontent.com claudeassets.com
+Gemini gemini.google.com makersuite.google.com notebooklm.google.com notebooklm.google labs.google aistudio.google.com generativelanguage.googleapis.com gemini.googleusercontent.com
+FinanceCN eastmoney.com 10jqka.com.cn xueqiu.com cninfo.com.cn sse.com.cn szse.cn cs.com.cn cls.cn stcn.com hexun.com hithink.com.cn cffex.com.cn bse.cn
+FinanceGlobal finance.yahoo.com bloomberg.com reuters.com tradingview.com wsj.com ft.com investing.com sec.gov nasdaq.com marketwatch.com cnbc.com federalreserve.gov stlouisfed.org bls.gov bea.gov treasury.gov imf.org worldbank.org spglobal.com morningstar.com barrons.com seekingalpha.com tradingview-widget.com tradingview-static.com finance.google.com
 YouTube youtube.com youtu.be googlevideo.com ytimg.com youtube-nocookie.com
 Spotify spotify.com scdn.co spotifycdn.com spotify.net
 Netflix netflix.com nflxvideo.net nflximg.net nflxso.net nflxext.com
@@ -11,6 +23,6 @@ Telegram telegram.org t.me telegram.me telegra.ph
 X twitter.com x.com twimg.com t.co
 GitHub github.com githubusercontent.com githubassets.com github.io
 Google google.com googleapis.com gstatic.com googleusercontent.com
-Microsoft microsoft.com live.com office.com office365.com onedrive.com
+Microsoft microsoft.com live.com office.com office365.com
 Apple apple.com icloud.com mzstatic.com apple.com.cn
-DIRECT cn baidu.com qq.com taobao.com jd.com bilibili.com weibo.com alipay.com
+DIRECT cn baidu.com qq.com taobao.com jd.com bilibili.com weibo.com alipay.com tencent.com weixin.com qpic.cn gtimg.com jdcloud.com taobaocdn.com alicdn.com aliyuncs.com douyin.com douyincdn.com bytedance.com xiaohongshu.com xhscdn.com zhihu.com zhimg.com 163.com sina.com.cn iqiyi.com youku.com meituan.com dianping.com bilivideo.com hdslb.com
