@@ -1,0 +1,16 @@
+Block doubleclick.net googlesyndication.com googleadservices.com adservice.google.com app-measurement.com adsrvr.org adjust.com hotjar.com clarity.ms scorecardresearch.com
+OpenAI chatgpt.com openai.com oaistatic.com oaiusercontent.com chat.com
+Claude claude.ai claude.com anthropic.com claudeusercontent.com
+Gemini gemini.google.com aistudio.google.com generativelanguage.googleapis.com gemini.googleusercontent.com
+FinanceCN eastmoney.com 10jqka.com.cn xueqiu.com cninfo.com.cn sse.com.cn szse.cn cs.com.cn
+FinanceGlobal finance.yahoo.com bloomberg.com reuters.com tradingview.com wsj.com ft.com investing.com sec.gov nasdaq.com marketwatch.com cnbc.com
+YouTube youtube.com youtu.be googlevideo.com ytimg.com youtube-nocookie.com
+Spotify spotify.com scdn.co spotifycdn.com spotify.net
+Netflix netflix.com nflxvideo.net nflximg.net nflxso.net nflxext.com
+Telegram telegram.org t.me telegram.me telegra.ph
+X twitter.com x.com twimg.com t.co
+GitHub github.com githubusercontent.com githubassets.com github.io
+Google google.com googleapis.com gstatic.com googleusercontent.com
+Microsoft microsoft.com live.com office.com office365.com onedrive.com
+Apple apple.com icloud.com mzstatic.com apple.com.cn
+DIRECT cn baidu.com qq.com taobao.com jd.com bilibili.com weibo.com alipay.com

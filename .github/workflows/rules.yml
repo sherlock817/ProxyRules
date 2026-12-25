@@ -1,0 +1,31 @@
+name: Build and check rules
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [routes.txt, build.py, check.js, '.github/workflows/rules.yml']
+  schedule:
+    - cron: '27 20 * * *'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 build.py
+          node --check check.js
+          git add Loon/Sherlock.conf QuantumultX/Sherlock.conf
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh client profiles'
+            git push origin HEAD:main
+          fi
+      - name: Check upstream lists
+        run: |
+          for u in $(awk -F, '/^https:/{print $1}' */Sherlock.conf); do
+            curl -fsSL --retry 2 --max-time 60 "$u" -o /tmp/list
+            grep -Eiq '^(host|domain|ip)' /tmp/list
+          done
