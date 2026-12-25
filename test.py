@@ -11,7 +11,7 @@ for folder in ('Loon','QuantumultX'):
    fields=[x.strip() for x in rest.split(',')]
    if folder=='QuantumultX': name=fields.pop(0)
    else:fields.pop(0)
-   assert name not in groups and Path('Icons/'+name+'.png').exists()
+   assert name not in groups and Path('Icons/'+line.split('/Icons/')[-1].split('?')[0]).exists()
    groups[name]=[v for v in fields if '=' not in v and not v.startswith('FAll')]
   if line.lower().startswith(('domain-suffix,','host-suffix,')):
    _,d,g=line.split(',')
@@ -28,7 +28,13 @@ for folder in ('Loon','QuantumultX'):
   assert next(v for key,v in domains.items() if d==key or d.endswith('.'+key))==g,d
  for d,g in [('copilot.microsoft.com','Copilot'),('gemini.google.com','Gemini'),('onedrive.live.com','OneDrive'),('ads.youtube.com','Block'),('sse.com.cn','FinanceCN'),('finance.google.com','FinanceGlobal'),('apps.apple.com','AppleGlobal')]:
   assert domains[d]==g
- assert lines.count('FINAL,Main')==1 and len(groups)==48
+ assert lines.count('FINAL,漏网之鱼')==1 and len(groups)==50
+ assert groups['国内直连']==['DIRECT','Main']
+ assert groups['漏网之鱼']==['Main','DIRECT','REJECT']
+ assert 'GEOIP,CN,国内直连' in lines
+ assert any('ChinaMax.list' in l and 'policy=国内直连,' in l for l in lines)
+ assert domains['baidu.com']==domains['cn']=='国内直连'
+ assert sum(l.lower().startswith(('ip-cidr','ip6-cidr')) and ',DIRECT' in l for l in lines)==7
  profiles.append(domains)
  print(folder,len(groups),'groups checked')
 assert profiles[0]==profiles[1]

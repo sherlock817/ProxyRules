@@ -1,6 +1,6 @@
-# Sherlock 2.1 · 策略图标
+# Sherlock 2.2 · 策略图标
 
-40 个 PNG 来自 [Koolson/Qure Color](https://github.com/Koolson/Qure/tree/4ec0bc969be9b0c12356f483a069cf02f9806c23/IconSet/Color)，仅调整文件名。遵循[原项目说明](https://github.com/Koolson/Qure#readme)，仅供非商业学习参考，图标与商标权利归各自权利人。其余 8 个为 Sherlock 原有标识。
+42 个 PNG 来自 [Koolson/Qure Color](https://github.com/Koolson/Qure/tree/4ec0bc969be9b0c12356f483a069cf02f9806c23/IconSet/Color)，仅调整文件名。遵循[原项目说明](https://github.com/Koolson/Qure#readme)，仅供非商业学习参考，图标与商标权利归各自权利人。其余 8 个为 Sherlock 原有标识。
 
 | 预览 | 策略 | 原始图标 |
 |---|---|---|
@@ -52,3 +52,5 @@
 | <img width="36" src="News.png"> | News | Sherlock |
 | <img width="36" src="Perplexity.png"> | Perplexity | Sherlock |
 | <img width="36" src="Reddit.png"> | Reddit | Sherlock |
+| <img width="36" src="Direct.png"> | 国内直连 | [Direct.png](https://github.com/Koolson/Qure/blob/4ec0bc969be9b0c12356f483a069cf02f9806c23/IconSet/Color/Direct.png) |
+| <img width="36" src="Final.png"> | 漏网之鱼 | [Final.png](https://github.com/Koolson/Qure/blob/4ec0bc969be9b0c12356f483a069cf02f9806c23/IconSet/Color/Final.png) |

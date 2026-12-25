@@ -1,4 +1,4 @@
-# Sherlock 2.1 · ProxyRules
+# Sherlock 2.2 · ProxyRules
 
 [下载 Loon](https://raw.githubusercontent.com/sherlock817/ProxyRules/main/Loon/Sherlock.conf) · [下载 Quantumult X](https://raw.githubusercontent.com/sherlock817/ProxyRules/main/QuantumultX/Sherlock.conf) · [构建状态](https://github.com/sherlock817/ProxyRules/actions) · [编辑规则](routes.txt)
 
@@ -8,6 +8,8 @@
 
 | 目的 | 选择 | 行为 |
 |---|---|---|
+| 国内直连 | DIRECT 或 Main | 默认直连。控制普通国内域名、ChinaMax 和 GEOIP CN，局域网仍直连，独立服务保持原策略 |
+| 漏网之鱼 | Main、DIRECT 或 REJECT | 默认 Main，仅控制未匹配流量。选 DIRECT 会让这些请求直接发出，REJECT 会阻断 |
 | 平时上网 | Main → Failover | 600 秒可用性检查，按顺序故障转移 |
 | 自动测速 | Main → AutoAll 或 AutoJP 等 | 900 秒周期，容差 80 毫秒，实际调度由客户端决定 |
 | 固定节点 | Pinned → All → 具体节点 | 默认供七组 AI 服务共用，切勿选自动组 |
@@ -17,7 +19,7 @@
 
 ![手选日本](Icons/JP.png) ![自动日本](Icons/AutoJP.png) ![固定](Icons/Pinned.png) ![广告](Icons/Block.png)
 
-七个地区的手选组使用旗帜，自动组使用地区缩写。40 个图标来自 [Koolson/Qure Color](https://github.com/Koolson/Qure)，仅供非商业学习参考，权利归原作者。另有 8 个沿用 Sherlock 图标。[完整图标对照与出处](Icons/README.md)。支持 HK、TW、JP、SG、US、KR、UK、Other。按名称识别，地区混写可能重复，空组请勿选用。自动测试可能增加耗电和流量。
+七个地区的手选组使用旗帜，自动组使用地区缩写。42 个图标来自 [Koolson/Qure Color](https://github.com/Koolson/Qure)，仅供非商业学习参考，权利归原作者。另有 8 个沿用 Sherlock 图标。[完整图标对照与出处](Icons/README.md)。支持 HK、TW、JP、SG、US、KR、UK、Other。按名称识别，地区混写可能重复，空组请勿选用。自动测试可能增加耗电和流量。
 
 ## 服务去向
 
