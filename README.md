@@ -1,4 +1,4 @@
-# Sherlock 2.0 · ProxyRules
+# Sherlock 2.1 · ProxyRules
 
 [下载 Loon](https://raw.githubusercontent.com/sherlock817/ProxyRules/main/Loon/Sherlock.conf) · [下载 Quantumult X](https://raw.githubusercontent.com/sherlock817/ProxyRules/main/QuantumultX/Sherlock.conf) · [构建状态](https://github.com/sherlock817/ProxyRules/actions) · [编辑规则](routes.txt)
 
@@ -17,7 +17,7 @@
 
 ![手选日本](Icons/JP.png) ![自动日本](Icons/AutoJP.png) ![固定](Icons/Pinned.png) ![广告](Icons/Block.png)
 
-波形代表测速，横线代表普通策略。支持 HK、TW、JP、SG、US、KR、UK、Other。按名称识别，地区混写可能重复，空组请勿选用。自动测试可能增加耗电和流量。
+七个地区的手选组使用旗帜，自动组使用地区缩写。40 个图标来自 [Koolson/Qure Color](https://github.com/Koolson/Qure)，仅供非商业学习参考，权利归原作者。另有 8 个沿用 Sherlock 图标。[完整图标对照与出处](Icons/README.md)。支持 HK、TW、JP、SG、US、KR、UK、Other。按名称识别，地区混写可能重复，空组请勿选用。自动测试可能增加耗电和流量。
 
 ## 服务去向
 

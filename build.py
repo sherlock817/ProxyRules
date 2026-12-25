@@ -21,7 +21,7 @@ for l in Path('routes.txt').read_text(encoding='utf8').splitlines():
   assert re.fullmatch('[a-z0-9.-]+',d) and d not in routes
   routes[d]=g
 for q,folder in enumerate(['Loon','QuantumultX']):
- a=['# Sherlock 2.0 | Add subscriptions locally. Never commit credentials.']
+ a=['# Sherlock 2.1 | Add subscriptions locally. Never commit credentials.']
  domestic=['cn']+[d for d,g in routes.items() if g in ('DIRECT','FinanceCN') and d!='cn' and not d.endswith('.cn')]
  localdns='https://dns.alidns.com/dns-query'
  if q:
@@ -31,7 +31,7 @@ for q,folder in enumerate(['Loon','QuantumultX']):
   a += [f'F{k} = NameRegex, FilterKey = "(?i){v}"' for k,v in regions.items()]
   a+=['[Proxy Group]']
  def group(k,members,kind=None):
-  icon=base+'Icons/'+k+'.png'
+  icon=base+'Icons/'+k+'.png?v=21'
   assert Path('Icons/'+k+'.png').exists(),k
   if q: a.append(f'{kind or "static"} = {k}, {members}, img-url={icon}')
   else: a.append(f'{k} = {kind or "select"},{members},img-url={icon}')
